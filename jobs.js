@@ -1,0 +1,38 @@
+export const jobs = [
+  {
+    id: 1,
+    company: "TCS",
+    role: "Frontend Developer",
+    status: "Applied",
+    location: "Bangalore",
+    appliedDate: "2025-12-20",
+    priority: "High",
+  },
+  {
+    id: 2,
+    company: "Infosys",
+    role: "Web Developer",
+    status: "Interview",
+    location: "Hyderabad",
+    appliedDate: "2025-12-18",
+    priority: "Medium",
+  },
+  {
+    id: 3,
+    company: "Wipro",
+    role: "React Developer",
+    status: "Rejected",
+    location: "Pune",
+    appliedDate: "2025-12-15",
+    priority: "Low",
+  },
+  {
+    id: 4,
+    company: "Accenture",
+    role: "UI Engineer",
+    status: "Applied",
+    location: "Chennai",
+    appliedDate: "2025-12-22",
+    priority: "High",
+  },
+];
